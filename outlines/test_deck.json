@@ -1,0 +1,14 @@
+{
+  "title": "AI Governance Framework",
+  "subtitle": "A Multi-Layered Approach to Effective AI Governance",
+  "slides": [
+    {
+      "title": "Multi-Layered AI Governance Approach",
+      "body": "SAFEGUARDS\n• Interrupt\n• Human-loop\n• Confidential Data\n\nPROCESS CONTROLS\n• Risk Based\n• Auditability\n• Monitoring\n\nSTRUCTURES\n• Accountability"
+    },
+    {
+      "title": "Guardrails at Main Components",
+      "body": "Technical safeguards applied at each component:\n\n• MODEL\n• ORCH. (Orchestration)\n• TOOL\n• TEST\n• MONITOR"
+    }
+  ]
+}

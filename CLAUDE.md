@@ -1,17 +1,32 @@
 # CLAUDE.md
 
-# Claude Instructions
+# Project: PPT Generator from Text + Images
 
-This repo should:
+This project builds a command-line tool that takes:
+1. A JSON outline describing slide titles and bodies.
+2. A folder of images (one per slide, in order).
+3. An optional PPTX template file.
 
-- Take in text (JSON/Markdown) and images.
-- Use Python (python-pptx) to generate PowerPoint presentations.
-- Provide a CLI script that:
-  - Reads images from `images/`
-  - Reads slide text from `outlines/outline.json`
-  - Produces `output/presentation.pptx`
+And produces:
+- A finished PowerPoint presentation (.pptx) using python-pptx, saved in output/.
 
-Please help:
-- Scaffold the project structure.
-- Write clean, well-commented Python code.
-- Suggest improvements and tests.
+All code must live in the src/ directory.
+
+---
+
+## Primary Responsibilities for Claude
+
+Claude should:
+- Create and maintain clean Python modules related to PPT generation.
+- Use python-pptx for slide creation and layout.
+- Ensure compatibility with MacOS Python environments.
+- Provide clear, editable code.
+- Never overwrite existing files without asking for confirmation.
+- Recommend structural improvements when needed.
+
+---
+
+## Required File Structure
+
+The final project must include:
+
